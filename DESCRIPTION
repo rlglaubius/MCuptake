@@ -36,6 +36,6 @@ LinkingTo:
     rstan (>= 2.18.1),
     StanHeaders (>= 2.18.0)
 Depends: 
-    R (>= 3.4.0)
+    R (>= 3.5)
 Biarch: true
 SystemRequirements: GNU make
